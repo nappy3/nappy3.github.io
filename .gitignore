@@ -1,0 +1,6 @@
+# Sublime files (I (noodle) use these)
+*.sublime-project
+*.sublime-workspace
+
+# Local-only
+hidden/
